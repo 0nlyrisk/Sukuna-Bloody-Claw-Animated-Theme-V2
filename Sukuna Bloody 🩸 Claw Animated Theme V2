@@ -1,0 +1,429 @@
+{
+  "name": "Sukuna Bloody 🩸 Claw Animated Theme V2",
+  "description": "A black theme with smoky blue-gray shadow tones and a vivid muted blood-red accent, inspired by the JJK Sukuna hand poster",
+  "version": "1.1",
+  "authors": [
+    {
+      "name": "⁷𝐌 𝐑𝐢𝐬𝐤",
+      "id": "1113130615630471290"
+    }
+  ],
+  "semanticColors": {
+    "ANDROID_RIPPLE": [
+      "#202a36"
+    ],
+    "CONTEXT_MENU_BACKDROP_BACKGROUND": [
+      "#c81f2e66"
+    ],
+    "CHAT_BACKGROUND": [
+      "#050608"
+    ],
+    "BACKGROUND_ACCENT": [
+      "#161c24"
+    ],
+    "BACKGROUND_FLOATING": [
+      "#020303"
+    ],
+    "BACKGROUND_MENTIONED": [
+      "#202a36"
+    ],
+    "FORUM_POST_TAG_BACKGROUND": [
+      "#161c24"
+    ],
+    "BACKGROUND_MENTIONED_HOVER": [
+      "#202a36"
+    ],
+    "SCROLLBAR_THIN_THUMB": [
+      "#c81f2eCC"
+    ],
+    "SCROLLBAR_THIN_TRACK": [
+      "#c81f2e00"
+    ],
+    "SCROLLBAR_AUTO_THUMB": [
+      "transparent"
+    ],
+    "SCROLLBAR_AUTO_TRACK": [
+      "#05060800"
+    ],
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "#161c24"
+    ],
+    "REDESIGN_ACTIVITY_CARD_BACKGROUND": [
+      "#050608"
+    ],
+    "REDESIGN_ACTIVITY_CARD_BACKGROUND_PRESSED": [
+      "#161c24"
+    ],
+    "CHANNELS_DEFAULT": [
+      "#FFFFFF"
+    ],
+    "BACKGROUND_MESSAGE_HOVER": [
+      "#161c24"
+    ],
+    "BACKGROUND_NESTED_FLOATING": [
+      "#020303"
+    ],
+    "BACKGROUND_MOBILE_PRIMARY": [
+      "#050608"
+    ],
+    "BACKGROUND_MOBILE_SECONDARY": [
+      "#020303"
+    ],
+    "BACKGROUND_MODIFIER_ACCENT": [
+      "#202a36"
+    ],
+    "BACKGROUND_MODIFIER_ACTIVE": [
+      "#c81f2e25"
+    ],
+    "BACKGROUND_MODIFIER_HOVER": [
+      "#202a3618"
+    ],
+    "BACKGROUND_MODIFIER_SELECTED": [
+      "#05060835"
+    ],
+    "BACKGROUND_PRIMARY": [
+      "#050608"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#020303"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#020303"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#161c24"
+    ],
+    "BG_BASE_PRIMARY": [
+      "#050608"
+    ],
+    "BG_BASE_SECONDARY": [
+      "#020303"
+    ],
+    "BG_BASE_TERTIARY": [
+      "#050608"
+    ],
+    "BG_BACKDROP": [
+      "#05060866"
+    ],
+    "HOME_BACKGROUND": [
+      "#020303"
+    ],
+    "BORDER_FAINT": [
+      "#202a36"
+    ],
+    "BORDER_STRONG": [
+      "#202a36"
+    ],
+    "BORDER_SUBTLE": [
+      "#050608"
+    ],
+    "CARD_SECONDARY_BG": [
+      "#161c24"
+    ],
+    "CARD_PRIMARY_BG": [
+      "#161c24"
+    ],
+    "CHANNEL_ICON": [
+      "#c81f2e"
+    ],
+    "EMBED_BACKGROUND": [
+      "#161c24"
+    ],
+    "HEADER_PRIMARY": [
+      "#eceff2"
+    ],
+    "HEADER_SECONDARY": [
+      "#6b7078"
+    ],
+    "INTERACTIVE_ACTIVE": [
+      "#eceff2"
+    ],
+    "INTERACTIVE_HOVER": [
+      "#FFFFFF"
+    ],
+    "INTERACTIVE_MUTED": [
+      "#c81f2e50"
+    ],
+    "INTERACTIVE_NORMAL": [
+      "#eceff2"
+    ],
+    "MENTION_BACKGROUND": [
+      "#202a36"
+    ],
+    "MENTION_FOREGROUND": [
+      "#c81f2e"
+    ],
+    "REDESIGN_BUTTON_SECONDARY_ALT_BACKGROUND": [
+      "#161c24"
+    ],
+    "REDESIGN_BUTTON_SECONDARY_BACKGROUND": [
+      "#161c24"
+    ],
+    "REDESIGN_BUTTON_SECONDARY_BORDER": [
+      "#050608"
+    ],
+    "REDESIGN_BUTTON_DANGER_BACKGROUND": [
+      "#c81f2e"
+    ],
+    "REDESIGN_CHANNEL_CATEGORY_NAME_TEXT": [
+      "#c81f2e"
+    ],
+    "REDESIGN_CHANNEL_NAME_TEXT": [
+      "#eceff2"
+    ],
+    "REDESIGN_CHAT_INPUT_BACKGROUND": [
+      "#161c24"
+    ],
+    "SPOILER_HIDDEN_BACKGROUND": [
+      "#202a36"
+    ],
+    "STATUS_DANGER": [
+      "#c81f2e"
+    ],
+    "STATUS_DANGER_BACKGROUND": [
+      "#c81f2e"
+    ],
+    "STATUS_DANGER_TEXT": [
+      "#c81f2e"
+    ],
+    "POLLS_NORMAL_FILL_HOVER": [
+      "#161c24"
+    ],
+    "POLLS_NORMAL_IMAGE_BACKGROUND": [
+      "#161c24"
+    ],
+    "POLLS_VICTOR_FILL": [
+      "#202a36"
+    ],
+    "TEXT_LINK": [
+      "#c81f2e"
+    ],
+    "TEXT_MUTED": [
+      "#6b7078"
+    ],
+    "TEXT_NORMAL": [
+      "#eceff2"
+    ],
+    "TEXT_PRIMARY": [
+      "#eceff2"
+    ],
+    "TEXT_SECONDARY": [
+      "#6b7078"
+    ],
+    "KEYBOARD": [
+      "#050608"
+    ],
+    "PANEL_BG": [
+      "#050608"
+    ],
+    "BACKGROUND_BASE_LOWEST": [
+      "#020303"
+    ]
+  },
+  "rawColors": {
+    "BLUE_260": "#c81f2e",
+    "BLUE_300": "#c81f2e",
+    "BLUE_330": "#c81f2e",
+    "BLUE_345": "#eceff2",
+    "BLUE_360": "#6b7078",
+    "BLUE_400": "#c81f2e",
+    "BLUE_430": "#161c24",
+    "BLUE_460": "#161c24",
+    "BLUE_500": "#161c24",
+    "BLUE_530": "#161c24",
+    "BLUE_560": "#202a36",
+    "BLUE_600": "#202a36",
+    "BLUE_630": "#202a36",
+    "BLUE_660": "#020303",
+    "BLUE_700": "#020303",
+    "BRAND_260": "#c81f2e",
+    "BRAND_300": "#c81f2e",
+    "BRAND_330": "#c81f2e",
+    "BRAND_345": "#eceff2",
+    "BRAND_360": "#6b7078",
+    "BRAND_400": "#c81f2e",
+    "BRAND_430": "#161c24",
+    "BRAND_460": "#161c24",
+    "BRAND_500": "#c81f2e",
+    "BRAND_530": "#161c24",
+    "BRAND_560": "#202a36",
+    "BRAND_600": "#202a36",
+    "BRAND_630": "#202a36",
+    "BRAND_660": "#020303",
+    "BRAND_700": "#020303",
+    "GREEN_260": "#c81f2e",
+    "GREEN_300": "#c81f2e",
+    "GREEN_330": "#c81f2e",
+    "GREEN_345": "#eceff2",
+    "GREEN_360": "#c81f2e",
+    "GREEN_400": "#c81f2e",
+    "GREEN_430": "#161c24",
+    "GREEN_460": "#161c24",
+    "GREEN_500": "#161c24",
+    "GREEN_530": "#161c24",
+    "GREEN_560": "#202a36",
+    "GREEN_600": "#202a36",
+    "GREEN_630": "#202a36",
+    "GREEN_660": "#020303",
+    "GREEN_700": "#020303",
+    "RED_260": "#c81f2e",
+    "RED_300": "#c81f2e",
+    "RED_330": "#c81f2e",
+    "RED_345": "#eceff2",
+    "RED_360": "#6b7078",
+    "RED_400": "#c81f2e",
+    "RED_430": "#161c24",
+    "RED_460": "#161c24",
+    "RED_500": "#161c24",
+    "RED_530": "#161c24",
+    "RED_560": "#202a36",
+    "RED_600": "#202a36",
+    "RED_630": "#202a36",
+    "RED_660": "#020303",
+    "RED_700": "#020303",
+    "ORANGE_260": "#c81f2e",
+    "ORANGE_300": "#c81f2e",
+    "ORANGE_330": "#c81f2e",
+    "ORANGE_345": "#eceff2",
+    "ORANGE_360": "#6b7078",
+    "ORANGE_400": "#c81f2e",
+    "ORANGE_430": "#161c24",
+    "ORANGE_460": "#161c24",
+    "ORANGE_500": "#161c24",
+    "ORANGE_530": "#161c24",
+    "ORANGE_560": "#202a36",
+    "ORANGE_600": "#202a36",
+    "ORANGE_630": "#202a36",
+    "ORANGE_660": "#020303",
+    "ORANGE_700": "#020303",
+    "YELLOW_260": "#c81f2e",
+    "YELLOW_300": "#c81f2e",
+    "YELLOW_330": "#c81f2e",
+    "YELLOW_345": "#eceff2",
+    "YELLOW_360": "#6b7078",
+    "YELLOW_400": "#c81f2e",
+    "YELLOW_430": "#161c24",
+    "YELLOW_460": "#161c24",
+    "YELLOW_500": "#161c24",
+    "YELLOW_530": "#161c24",
+    "YELLOW_560": "#202a36",
+    "YELLOW_600": "#202a36",
+    "YELLOW_630": "#202a36",
+    "YELLOW_660": "#020303",
+    "YELLOW_700": "#020303",
+    "BRAND_200": "#c81f2e",
+    "BRAND_730": "#202a36",
+    "PLUM_1": "#6b7078",
+    "PLUM_10": "#6b7078",
+    "PLUM_11": "#c81f2e",
+    "PLUM_13": "#202a36",
+    "PLUM_15": "#161c24",
+    "PLUM_16": "#161c24",
+    "PLUM_17": "#161c24",
+    "PLUM_18": "#050608",
+    "PLUM_19": "#050608",
+    "PLUM_20": "#050608",
+    "PLUM_21": "#161c24",
+    "PLUM_22": "#020303",
+    "PLUM_24": "#020303",
+    "PLUM_25": "#020303",
+    "PLUM_3": "#eceff2",
+    "PLUM_4": "#eceff2",
+    "PLUM_6": "#eceff2",
+    "PLUM_9": "#6b7078",
+    "PRIMARY_100": "#FFFFFF",
+    "PRIMARY_200": "#FFFFFF",
+    "PRIMARY_300": "#c81f2e",
+    "PRIMARY_330": "#FFFFFF",
+    "PRIMARY_360": "#FFFFFF",
+    "PRIMARY_400": "#FFFFFF",
+    "PRIMARY_460": "#202a36",
+    "PRIMARY_500": "#161c24",
+    "PRIMARY_530": "#161c24",
+    "PRIMARY_600": "#161c24",
+    "PRIMARY_630": "#161c24",
+    "PRIMARY_645": "#050608",
+    "PRIMARY_660": "#161c24",
+    "PRIMARY_700": "#161c24",
+    "PRIMARY_730": "#161c24",
+    "PRIMARY_800": "#161c24",
+    "GUILD_BOOSTING_PINK": "#c81f2e",
+    "GUILD_BOOSTING_PURPLE": "#c81f2e",
+    "GUILD_BOOSTING_PURPLE_FOR_GRADIENTS": "#c81f2e",
+    "ROLE_DEFAULT": "#FFFFFF",
+    "WHITE_500": "#FFFFFF",
+    "WHITE_630": "#c81f2e"
+  },
+  "fonts": {
+    "ABCGintoNord-ExtraBold": "https://github.com/Quinxxxx/Meloso/blob/main/Meloso-Bold.ttf?raw=1",
+    "ggsans-Bold": "https://github.com/Quinxxxx/Meloso/blob/main/Meloso-Bold.ttf?raw=1",
+    "ggsans-BoldItalic": "https://github.com/Quinxxxx/Meloso/blob/main/Meloso-BoldItalic.ttf?raw=1",
+    "ggsans-ExtraBold": "https://github.com/Quinxxxx/Meloso/blob/main/Meloso-Bold.ttf?raw=1",
+    "ggsans-ExtraBoldItalic": "https://github.com/Quinxxxx/Meloso/blob/main/Meloso-BoldItalic.ttf?raw=1",
+    "ggsans-Medium": "https://github.com/VodkaXMartini/images/raw/main/Roboto-Regular.ttf?raw=1",
+    "ggsans-MediumItalic": "https://github.com/VodkaXMartini/images/raw/main/Roboto-Regular.ttf?raw=1",
+    "ggsans-Normal": "https://github.com/VodkaXMartini/images/raw/main/Roboto-Regular.ttf?raw=1",
+    "ggsans-NormalItalic": "https://github.com/VodkaXMartini/images/raw/main/Roboto-Regular.ttf?raw=1",
+    "ggsans-Semibold": "https://github.com/VodkaXMartini/images/raw/main/Roboto-Regular.ttf?raw=1",
+    "ggsans-SemiboldItalic": "https://github.com/VodkaXMartini/images/raw/main/Roboto-Regular.ttf?raw=1",
+    "NotoSans-Bold": "https://github.com/VodkaXMartini/images/raw/main/Roboto-Regular.ttf?raw=1",
+    "NotoSans-ExtraBold": "https://github.com/VodkaXMartini/images/raw/main/Roboto-Regular.ttf?raw=1",
+    "NotoSans-Medium": "https://github.com/VodkaXMartini/images/raw/main/Roboto-Regular.ttf?raw=1",
+    "NotoSans-Normal": "https://github.com/VodkaXMartini/images/raw/main/Roboto-Regular.ttf?raw=1",
+    "NotoSans-NormalItalic": "https://github.com/VodkaXMartini/images/raw/main/Roboto-Regular.ttf?raw=1",
+    "NotoSans-Semibold": "https://github.com/Quinxxxx/Meloso/blob/main/Meloso-Medium.ttf?raw=1",
+    "SourceCodePro-Semibold": "https://github.com/Quinxxxx/Meloso/blob/main/Meloso-Medium.ttf?raw=1"
+  },
+  "plus": {
+    "version": 0,
+    "iconpack": "rosiecord-plumpy",
+    "mentionLineColor": "#c81f2e",
+    "backgroundImageUrl": "PASTE_BACKGROUND_IMAGE_URL_HERE",
+    "backgroundAlpha": 0.4,
+    "blur": 0.75,
+    "customIconOverlays": true,
+    "customMessageMentionLineColor": true,
+    "icons": {
+      "ic_new_pins": [
+        "#c81f2e"
+      ],
+      "reply_bar": [
+        "#c81f2e"
+      ],
+      "mention_pill": [
+        "#c81f2e"
+      ],
+      "mention_line": [
+        "#c81f2e"
+      ],
+      "StatusOnline": [
+        "#23a55a"
+      ],
+      "StatusMobileOnline": [
+        "#23a55a"
+      ],
+      "StatusIdle": [
+        "#f0b232"
+      ],
+      "StatusDND": [
+        "#f23f43"
+      ],
+      "StatusOffline": [
+        "#80848e"
+      ],
+      "StatusStreaming": [
+        "#593695"
+      ]
+    },
+    "themes+": {
+      "customIconOverlays": true,
+      "customMessageMentionLineColor": true
+    }
+  },
+  "spec": 2,
+  "background": {
+    "url": "https://i.postimg.cc/mkpHqR5S/ezgif-8304ff46400b13f9.gif",
+    "alpha": 0.5,
+    "blur": 0.75
+  }
+}
